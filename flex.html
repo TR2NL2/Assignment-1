@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flex</title>
+    <style>
+        .box{
+            height:200px;
+            width:200px;
+            background-color: plum;
+            border:1px solid black;
+        }
+        .container{
+            display:flex;
+            height:500px;
+            border:1px solid black;
+            justify-content: space-evenly;
+           /* align-items: center;*/
+           /*align-items: baseline;*/
+           /*dfwf*/
+           align-items: end;
+        }
+        .two,.three,.one{
+            display:flex;
+            justify-content: center;
+            align-items: center;
+
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box one">1</div>
+        <div class="box two">2</div>
+        <div class="box three">3</div>
+    </div>
+</body>
+</html>
